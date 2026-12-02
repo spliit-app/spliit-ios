@@ -89,6 +89,7 @@ enum AccessibilityID {
         static let menuButton = "group.menu"
         static let editGroupButton = "group.edit"
         static let shareButton = "group.share"
+        static let exportButton = "group.export"
         // No identifiers for the tabs themselves: anything applied to a tab's content would
         // be stamped over every element inside it. The tab bar buttons carry their labels.
     }

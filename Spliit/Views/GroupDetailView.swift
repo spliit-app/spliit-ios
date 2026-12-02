@@ -17,6 +17,15 @@ struct GroupDetailView: View {
     /// What an intent knew about the expense before the form opened. Held apart from `Sheet` so
     /// the sheet's identity stays a plain string and it does not reopen when this changes.
     @State private var prefill: ExpensePrefill?
+    /// The CSV the server has produced, waiting in the share sheet. Held apart from `Sheet` for
+    /// the same reason `prefill` is: the settings and expense sheets are the group's own, and
+    /// this one is only ever opened by the export finishing.
+    @State private var exportedFile: ExportedFile?
+    /// What to delete when the sheet closes. Kept beside `exportedFile` because that is already
+    /// nil by the time `onDismiss` runs.
+    @State private var exportFolder: URL?
+    @State private var isExporting = false
+    @State private var exportFailure: String?
 
     init(groupID: String) {
         _model = State(initialValue: GroupDetailModel(groupID: groupID))
@@ -117,6 +126,18 @@ struct GroupDetailView: View {
         // intent arriving while the settings sheet is open swaps it for the form, and the
         // outgoing sheet's dismissal must not clear what the incoming one is about to read.
         .sheet(item: $sheet, onDismiss: { if sheet == nil { prefill = nil } }, content: sheetContent)
+        .sheet(item: $exportedFile, onDismiss: removeExportedFile) { file in
+            ShareSheet(items: [file.url])
+                .presentationDetents([.medium, .large])
+        }
+        .alert("Couldn’t export the expenses", isPresented: Binding(
+            get: { exportFailure != nil },
+            set: { if !$0 { exportFailure = nil } }
+        )) {
+            Button("OK", role: .cancel) {}
+        } message: {
+            Text(exportFailure ?? "")
+        }
         .task { await model.loadIfNeeded(using: client) }
         // The store belongs to the view layer, so the model is told who the user is rather than
         // asking. It is what attributes the delete that waits out its undo window, and it has to
@@ -149,11 +170,51 @@ struct GroupDetailView: View {
                     }
                     .accessibilityIdentifier(AccessibilityID.GroupDetail.shareButton)
                 }
+
+                Button("Export as CSV", systemImage: "tablecells") {
+                    Task { await exportExpenses() }
+                }
+                // The file is named after the group, and a group that has not loaded has no name.
+                .disabled(isExporting || model.group == nil)
+                .accessibilityIdentifier(AccessibilityID.GroupDetail.exportButton)
             } label: {
                 Label("Group actions", systemImage: "ellipsis")
             }
             .accessibilityIdentifier(AccessibilityID.GroupDetail.menuButton)
         }
+    }
+
+    /// Asks the group's own instance for its CSV, writes it where the share sheet can read it, and
+    /// opens the sheet. The file comes from the server rather than being built here, so it is the
+    /// one the web app downloads — same columns, same shares, same escaping.
+    private func exportExpenses() async {
+        guard !isExporting, let group = model.group else { return }
+        isExporting = true
+        defer { isExporting = false }
+
+        let exporter = ExpenseExporter(baseURL: app.instanceURL(forGroup: model.groupID))
+        do {
+            let file = try await exporter.export(groupID: model.groupID, groupName: group.name)
+            // A folder of its own, so the name the person sees in the share sheet is exactly the
+            // file's and two exports in a row cannot collide.
+            let folder = FileManager.default.temporaryDirectory
+                .appendingPathComponent(UUID().uuidString, isDirectory: true)
+            try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+            let url = folder.appendingPathComponent(file.filename)
+            try file.data.write(to: url, options: .atomic)
+            exportFolder = folder
+            exportedFile = ExportedFile(url: url)
+        } catch is CancellationError {
+            return
+        } catch {
+            exportFailure = error.localizedDescription
+        }
+    }
+
+    private func removeExportedFile() {
+        guard let folder = exportFolder else { return }
+        exportFolder = nil
+        try? FileManager.default.removeItem(at: folder)
     }
 
     /// A blank expense — divided however this group's expenses were last said to be divided —
@@ -280,4 +341,10 @@ struct GroupDetailView: View {
         guard !model.didFailToLoadBalances, model.reimbursements.isEmpty else { return }
         app.reviewPrompt.record(.groupSettledUp)
     }
+}
+
+/// A file the share sheet is about to hand over. `Identifiable` is only what `.sheet(item:)` asks.
+private struct ExportedFile: Identifiable {
+    let url: URL
+    var id: URL { url }
 }

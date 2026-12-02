@@ -689,6 +689,16 @@
         }
       }
     },
+    "Couldn’t export the expenses": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’exporter les dépenses"
+          }
+        }
+      }
+    },
     "Couldn’t load the activity": {
       "localizations": {
         "fr": {
@@ -1159,6 +1169,16 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dépenses"
+          }
+        }
+      }
+    },
+    "Export as CSV": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter en CSV"
           }
         }
       }

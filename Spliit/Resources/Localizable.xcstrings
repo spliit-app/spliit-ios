@@ -1183,6 +1183,16 @@
         }
       }
     },
+    "Export as JSON": {
+      "localizations": {
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exporter en JSON"
+          }
+        }
+      }
+    },
     "Feedback": {
       "localizations": {
         "fr": {

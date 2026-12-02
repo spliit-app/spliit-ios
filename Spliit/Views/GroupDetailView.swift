@@ -17,7 +17,7 @@ struct GroupDetailView: View {
     /// What an intent knew about the expense before the form opened. Held apart from `Sheet` so
     /// the sheet's identity stays a plain string and it does not reopen when this changes.
     @State private var prefill: ExpensePrefill?
-    /// The CSV the server has produced, waiting in the share sheet. Held apart from `Sheet` for
+    /// The file the server has produced, waiting in the share sheet. Held apart from `Sheet` for
     /// the same reason `prefill` is: the settings and expense sheets are the group's own, and
     /// this one is only ever opened by the export finishing.
     @State private var exportedFile: ExportedFile?
@@ -171,12 +171,18 @@ struct GroupDetailView: View {
                     .accessibilityIdentifier(AccessibilityID.GroupDetail.shareButton)
                 }
 
-                Button("Export as CSV", systemImage: "tablecells") {
-                    Task { await exportExpenses() }
-                }
                 // The file is named after the group, and a group that has not loaded has no name.
+                Button("Export as CSV", systemImage: "tablecells") {
+                    Task { await exportExpenses(as: .csv) }
+                }
                 .disabled(isExporting || model.group == nil)
                 .accessibilityIdentifier(AccessibilityID.GroupDetail.exportButton)
+
+                Button("Export as JSON", systemImage: "curlybraces") {
+                    Task { await exportExpenses(as: .json) }
+                }
+                .disabled(isExporting || model.group == nil)
+                .accessibilityIdentifier(AccessibilityID.GroupDetail.exportJSONButton)
             } label: {
                 Label("Group actions", systemImage: "ellipsis")
             }
@@ -184,17 +190,17 @@ struct GroupDetailView: View {
         }
     }
 
-    /// Asks the group's own instance for its CSV, writes it where the share sheet can read it, and
+    /// Asks the group's own instance for its CSV or JSON, writes it where the share sheet can read it, and
     /// opens the sheet. The file comes from the server rather than being built here, so it is the
     /// one the web app downloads — same columns, same shares, same escaping.
-    private func exportExpenses() async {
+    private func exportExpenses(as format: ExpenseExporter.Format) async {
         guard !isExporting, let group = model.group else { return }
         isExporting = true
         defer { isExporting = false }
 
         let exporter = ExpenseExporter(baseURL: app.instanceURL(forGroup: model.groupID))
         do {
-            let file = try await exporter.export(groupID: model.groupID, groupName: group.name)
+            let file = try await exporter.export(format, groupID: model.groupID, groupName: group.name)
             // A folder of its own, so the name the person sees in the share sheet is exactly the
             // file's and two exports in a row cannot collide.
             let folder = FileManager.default.temporaryDirectory

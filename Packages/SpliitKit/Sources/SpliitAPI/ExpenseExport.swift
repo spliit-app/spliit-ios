@@ -1,14 +1,20 @@
 import Foundation
 
-/// Fetches a group's expenses as the CSV file the web app offers.
+/// Fetches a group's expenses as the CSV or JSON file the web app offers.
 ///
-/// Not tRPC: the instance serves the file from a plain route,
-/// `GET /groups/<id>/expenses/export/csv`, and writing it down again here would only mean two
-/// products that have to be kept in step. Asking the server means the columns, the split-mode
+/// Not tRPC: the instance serves each file from a plain route,
+/// `GET /groups/<id>/expenses/export/<format>`, and writing it down again here would only mean
+/// two products that have to be kept in step. Asking the server means the columns, the split-mode
 /// labels, the formula escaping and — the part that is easy to get subtly wrong — each
 /// participant's share, apportioned by the same code the balances tab uses, are the web app's own
 /// and cannot drift from it.
 public struct ExpenseExporter: Sendable {
+
+    public enum Format: String, Sendable, CaseIterable {
+        case csv, json
+
+        var mimeSubstring: String { rawValue }
+    }
 
     /// Why an export didn't happen.
     public enum Failure: Error, Equatable, Sendable {
@@ -18,11 +24,13 @@ public struct ExpenseExporter: Sendable {
         case unavailable
         case network(String)
         case unexpectedResponse(status: Int)
-        /// The server answered, but not with a CSV file — a proxy's error page or a login wall.
-        case notCSV
+        /// The server answered, but not with the file asked for — a proxy's error page or a login
+        /// wall.
+        case notAFile
     }
 
-    /// A file ready to be written out: the bytes exactly as the server sent them, BOM included,
+    /// A file ready to be written out: the bytes exactly as the server sent them, BOM included
+    /// for a CSV,
     /// and the name the web app would have saved them under.
     public struct File: Equatable, Sendable {
         public let data: Data
@@ -50,10 +58,15 @@ public struct ExpenseExporter: Sendable {
         return URLSession(configuration: configuration)
     }()
 
-    public func export(groupID: String, groupName: String, on day: Date = Date()) async throws -> File {
-        var request = URLRequest(url: try routeURL(groupID: groupID))
+    public func export(
+        _ format: Format,
+        groupID: String,
+        groupName: String,
+        on day: Date = Date()
+    ) async throws -> File {
+        var request = URLRequest(url: try routeURL(groupID: groupID, format: format))
         request.httpMethod = "GET"
-        request.setValue("text/csv", forHTTPHeaderField: "Accept")
+        request.setValue(format == .csv ? "text/csv" : "application/json", forHTTPHeaderField: "Accept")
 
         let data: Data
         let response: URLResponse
@@ -75,18 +88,19 @@ public struct ExpenseExporter: Sendable {
         }
 
         let contentType = http.value(forHTTPHeaderField: "Content-Type")?.lowercased() ?? ""
-        guard contentType.contains("csv") else { throw Failure.notCSV }
+        guard contentType.contains(format.mimeSubstring) else { throw Failure.notAFile }
 
-        return File(data: data, filename: Self.filename(groupName: groupName, on: day))
+        return File(data: data, filename: Self.filename(format, groupName: groupName, on: day))
     }
 
-    /// `Spliit Export - <group> - YYYY-MM-DD.csv`, as the web app names it.
+    /// `Spliit Export - <group> - YYYY-MM-DD.csv` and `Spliit Export - YYYY-MM-DD.json`, as the
+    /// web app names them — its JSON file carries no group name, and neither does this one.
     ///
     /// The server's own name is only on the response as a `Content-Disposition`, with the group's
     /// name in a percent-encoded `filename*` beside an ASCII fallback; building it from the name
     /// this app already has avoids parsing that, and keeps working behind a proxy that drops the
     /// header. Characters a file name cannot hold are replaced rather than left to fail the write.
-    public static func filename(groupName: String, on day: Date = Date()) -> String {
+    public static func filename(_ format: Format, groupName: String, on day: Date = Date()) -> String {
         let forbidden = CharacterSet(charactersIn: "/\\:\0").union(.controlCharacters)
         let safeName = groupName.unicodeScalars
             .map { forbidden.contains($0) ? "_" : String($0) }
@@ -96,10 +110,14 @@ public struct ExpenseExporter: Sendable {
         let formatter = DateFormatter()
         formatter.locale = Locale(identifier: "en_US_POSIX")
         formatter.dateFormat = "yyyy-MM-dd"
-        return "Spliit Export - \(safeName) - \(formatter.string(from: day)).csv"
+        let date = formatter.string(from: day)
+        switch format {
+        case .csv: return "Spliit Export - \(safeName) - \(date).csv"
+        case .json: return "Spliit Export - \(date).json"
+        }
     }
 
-    func routeURL(groupID: String) throws -> URL {
+    func routeURL(groupID: String, format: Format) throws -> URL {
         guard var components = URLComponents(url: baseURL, resolvingAgainstBaseURL: false),
               components.scheme != nil, components.host != nil
         else {
@@ -110,7 +128,7 @@ public struct ExpenseExporter: Sendable {
         // A group ID is a nanoid, but it also arrives from pasted links: encode it so one with a
         // slash in it cannot name a different route.
         let encoded = groupID.addingPercentEncoding(withAllowedCharacters: .urlPathAllowed.subtracting(CharacterSet(charactersIn: "/"))) ?? groupID
-        components.percentEncodedPath = path + "groups/\(encoded)/expenses/export/csv"
+        components.percentEncodedPath = path + "groups/\(encoded)/expenses/export/\(format.rawValue)"
 
         guard let url = components.url else {
             throw TRPCClientError.invalidBaseURL(baseURL.absoluteString)
@@ -130,8 +148,8 @@ extension ExpenseExporter.Failure: LocalizedError {
             "Couldn’t reach the server. \(reason)"
         case .unexpectedResponse(let status):
             "The server answered with status \(status)."
-        case .notCSV:
-            "The server’s answer wasn’t a CSV file."
+        case .notAFile:
+            "The server’s answer wasn’t the file it was asked for."
         }
     }
 }

@@ -234,7 +234,7 @@ struct LiveServerTests {
         )
 
         let file = try await ExpenseExporter(baseURL: try #require(LiveServer.baseURL))
-            .export(groupID: group.id, groupName: group.name)
+            .export(.csv, groupID: group.id, groupName: group.name)
 
         #expect(file.data.prefix(3) == Data([0xEF, 0xBB, 0xBF]))
         let text = String(decoding: file.data.dropFirst(3), as: UTF8.self)
@@ -243,6 +243,12 @@ struct LiveServerTests {
         #expect(lines[0] == "\"Date\",\"Description\",\"Category\",\"Currency\",\"Cost\",\"Original cost\",\"Original currency\",\"Conversion rate\",\"Is Reimbursement\",\"Split mode\",\"Dana\",\"'=Eli\"")
         let rows = Set(lines.dropFirst())
         #expect(rows.contains("\"2026-03-14\",\"Dinner\",\"General\",\"EUR\",\"42.50\",,,,\"No\",\"Evenly\",21.25,-21.25"))
+        let jsonFile = try await ExpenseExporter(baseURL: try #require(LiveServer.baseURL))
+            .export(.json, groupID: group.id, groupName: group.name)
+        let object = try #require(try JSONSerialization.jsonObject(with: jsonFile.data) as? [String: Any])
+        #expect(object["name"] as? String == "Export round trip")
+        #expect((object["expenses"] as? [[String: Any]])?.count == 2)
+        #expect((object["participants"] as? [[String: Any]])?.count == 2)
         #expect(rows.contains("\"2026-03-14\",\"'=SUM(A1)\",\"General\",\"EUR\",\"36.96\",\"40.00\",\"USD\",\"0.9241\",\"No\",\"Evenly\",-18.48,18.48"))
     }
 

@@ -1,17 +1,215 @@
 {
-  "sourceLanguage" : "en",
-  "strings" : {
-    "NSCameraUsageDescription" : {
-      "comment" : "Shown when the expense form first opens the document scanner, and when the groups list first opens the QR scanner.",
-      "localizations" : {
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Spliit lit les reçus que vous photographiez et les codes QR des groupes que vous scannez, sur votre iPhone."
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "comment": "Shown when the expense form first opens the document scanner, and when the groups list first opens the QR scanner.",
+      "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit счытвае чэкі, якія вы фатаграфуеце, і QR-коды груп, якія вы сканіруеце, на вашым iPhone."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit a lenn en hoc’h iPhone an dikedennoù a luc’hskeudennit ha c’hodoù QR ar strolladoù a skanit."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit llegeix els tiquets que fotografies i els codis QR dels grups que escanejes, al teu iPhone."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit na vašem iPhonu čte účtenky, které vyfotíte, a QR kódy skupin, které naskenujete."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit liest die Belege, die du fotografierst, und die QR-Codes von Gruppen, die du scannst, auf deinem iPhone."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Το Spliit διαβάζει στο iPhone σας τις αποδείξεις που φωτογραφίζετε και τους κωδικούς QR των ομάδων που σαρώνετε."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit lee los recibos que fotografías y los códigos QR de los grupos que escaneas, en tu iPhone."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit loeb sinu iPhone’is tšekke, mida pildistad, ja QR-koode gruppidest, mida skannid."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit-ek zure iPhone-an irakurtzen ditu ateratzen dituzun tiketak eta eskaneatzen dituzun taldeen QR kodeak."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit lukee iPhonellasi ottamasi kuitit ja skannaamiesi ryhmien QR-koodit."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spliit lit les reçus que vous photographiez et les codes QR des groupes que vous scannez, sur votre iPhone."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit le os talóns que fotografas e os códigos QR dos grupos que escaneas, no teu iPhone."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A Spliit az iPhone-odon olvassa be az általad lefotózott nyugtákat és a beolvasott csoportok QR-kódjait."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit membaca struk yang Anda foto dan kode QR grup yang Anda pindai, di iPhone Anda."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit legge le ricevute che fotografi e i codici QR dei gruppi che scansioni, sul tuo iPhone."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliitは、あなたがiPhoneで撮影したレシートと、スキャンしたグループのQRコードを読み取ります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit은 사용자가 촬영한 영수증과 스캔한 그룹 QR 코드를 iPhone에서 읽습니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "„Spliit“ jūsų iPhone skaito čekius, kuriuos nufotografuojate, ir grupių QR kodus, kuriuos nuskaitote."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "നിങ്ങൾ ഫോട്ടോ എടുക്കുന്ന രസീതുകളും സ്കാൻ ചെയ്യുന്ന ഗ്രൂപ്പ് QR കോഡുകളും Spliit നിങ്ങളുടെ iPhone-ൽ വായിക്കുന്നു."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit ले तपाईंको iPhone मा तपाईंले खिचेका रसिद र स्क्यान गरेका समूहका QR कोड पढ्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit leest de bonnetjes die je fotografeert en de QR-codes van groepen die je scant, op je iPhone."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit legís sus vòstre iPhone los tiquets que fotografiatz e los còdes QR dels grops que numerizatz."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit odczytuje na Twoim iPhonie paragony, które fotografujesz, i kody QR grup, które skanujesz."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O Spliit lê os recibos que você fotografa e os QR codes dos grupos que você escaneia, no seu iPhone."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O Spliit lê os recibos que fotografas e os códigos QR dos grupos que digitalizas, no teu iPhone."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit citește bonurile pe care le fotografiezi și codurile QR ale grupurilor pe care le scanezi, pe iPhone-ul tău."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit считывает чеки, которые вы фотографируете, и QR-коды групп, которые вы сканируете, на вашем iPhone."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit na vašom iPhone číta pokladničné doklady, ktoré odfotíte, a QR kódy skupín, ktoré naskenujete."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit läser kvitton som du fotograferar och QR-koder för grupper som du skannar, på din iPhone."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit, fotoğrafını çektiğiniz fişleri ve taradığınız grupların QR kodlarını iPhone’unuzda okur."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit зчитує чеки, які ви фотографуєте, і QR-коди груп, які ви скануєте, на вашому iPhone."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit đọc hóa đơn bạn chụp và mã QR của nhóm bạn quét, trên iPhone của bạn."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit 会在你的 iPhone 上读取你拍摄的收据和你扫描的群组二维码。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Spliit 會在你的 iPhone 上讀取你拍攝的收據和你掃描的群組 QR 碼。"
           }
         }
       }
     }
   },
-  "version" : "1.0"
+  "version": "1.0"
 }

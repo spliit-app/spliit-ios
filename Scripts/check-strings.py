@@ -23,7 +23,11 @@ from pathlib import Path
 
 # Every language the app ships beyond the source one. Adding to this is what makes the check
 # start demanding translations for it.
-LANGUAGES = ["fr"]
+LANGUAGES = [
+    "fr", "be", "br", "ca", "cs", "de", "el", "es", "et", "eu", "fi", "gl", "hu", "id", "it",
+    "ja", "ko", "lt", "ml", "ne", "nl", "oc", "pl", "pt-BR", "pt-PT", "ro", "ru", "sk", "sv",
+    "tr", "uk", "vi", "zh-Hans", "zh-Hant",
+]
 
 REPO = Path(__file__).resolve().parent.parent
 

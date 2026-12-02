@@ -3,190 +3,3952 @@
   "strings": {
     "A group needs at least one participant.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "У групе павінен быць прынамсі адзін удзельнік."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ur strollad en deus ezhomm eus ur perzhiad da nebeutañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un grup necessita almenys un participant."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skupina potřebuje alespoň jednoho účastníka."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Eine Gruppe braucht mindestens eine teilnehmende Person."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Μια ομάδα χρειάζεται τουλάχιστον έναν συμμετέχοντα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un grupo necesita al menos un participante."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Grupis peab olema vähemalt üks osaleja."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Talde batek parte-hartzaile bat behar du gutxienez."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ryhmällä on oltava vähintään yksi osallistuja."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Un groupe doit compter au moins un participant."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un grupo precisa polo menos un participante."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A csoportnak legalább egy résztvevőre van szüksége."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Grup membutuhkan setidaknya satu peserta."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un gruppo deve avere almeno un partecipante."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "グループには少なくとも1人の参加者が必要です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "그룹에는 참여자가 최소 한 명 있어야 합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Grupėje turi būti bent vienas dalyvis."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ഒരു ഗ്രൂപ്പിന് കുറഞ്ഞത് ഒരു പങ്കാളി വേണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "समूहमा कम्तीमा एक सहभागी चाहिन्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Een groep heeft minstens één deelnemer nodig."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un grop a besonh d’almens un participant."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Grupa musi mieć co najmniej jednego uczestnika."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Um grupo precisa de pelo menos um participante."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Um grupo precisa de pelo menos um participante."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un grup are nevoie de cel puțin un participant."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "В группе должен быть хотя бы один участник."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skupina potrebuje aspoň jedného účastníka."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "En grupp behöver minst en deltagare."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bir grubun en az bir katılımcısı olmalıdır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "У групі має бути принаймні один учасник."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nhóm cần có ít nhất một người tham gia."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "群组至少需要一位成员。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "群組至少需要一位成員。"
           }
         }
       }
     },
     "All shares must be higher than 0.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Усе долі павінны быць большымі за 0."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "An holl rannoù a rank bezañ brasoc’h eget 0."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Totes les participacions han de ser superiors a 0."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Všechny podíly musí být větší než 0."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Anteile müssen größer als 0 sein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Όλα τα μερίδια πρέπει να είναι μεγαλύτερα από 0."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas las partes deben ser mayor que 0."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kõik osad peavad olema suuremad kui 0."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parte guztiek zero baino handiagoak izan behar dute."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jokaisen osuuden täytyy olla suurempi kuin 0."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Toutes les parts doivent être supérieures à 0."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Todas as partes deben ser maiores que 0."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Összes résznek nagyobbnak kell lennie, mint 0."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Semua porsi harus lebih tinggi dari 0."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutti gli importi devono essere superiori a 0."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてのシェアは0より大きくなければなりません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "각 몫은 0보다 커야 합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visos dalys turi būti didesnės nei 0."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "എല്ലാ ഓഹരികളും 0 ന് മുകളിലായിരിക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "सबै हिस्सा ० भन्दा ठुला हुनुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Een deel mag niet 0 zijn."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Totas las partes devon èsser superioras a 0."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wszystkie udziały muszą być większe niż 0."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as partes devem ser maiores que 0."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todas as partes devem ser maiores que 0."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toate părțile trebuie să fie mai mari de 0."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Все доли должны быть больше 0."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Všetky podiely musia byť väčšie ako 0."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alla delningar måste vara högre än 0."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tüm paylar 0'dan büyük olmalıdır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Усі частки повинні бути більшими за 0"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mọi phần phải lớn hơn 0."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有份额必须大于0。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "份額需大於 0。"
           }
         }
       }
     },
     "Another participant already has this name.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Удзельнік з такім імем ужо існуе."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ur perzhiad all en deus dija an anv-mañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un altre participant ja té el mateix nom."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jiný účastník už toto jméno má."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein anderer Teilnehmer hat bereits diesen Namen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ένας άλλος συμμετέχων έχει ήδη αυτό το όνομα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ya hay otro participante con el mismo nombre."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sellise nimega osaleja on juba olemas."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Badago izen hori duen beste kide bat."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tämä nimi on jo toisella osallistujalla."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Un autre participant porte déjà ce nom."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Outro participante xa ten este nome."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Egy másik résztvevőnek már ez a neve."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Peserta lain sudah menggunakan nama ini."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un altro partecipante ha già questo nome."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "別の参加者がすでにこの名前を使用しています。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이미 같은 이름을 가진 참가자가 있어요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toks vardas jau naudojamas kito dalyvio."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "മറ്റൊരു പങ്കാളിക്ക് ഇതേ പേര് ഇതിനകം ഉണ്ട്."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अर्को सहभागीको यही नाम पहिल्यै छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Er is al een deelnemer met deze naam."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Un autre participant a ja aqueste nom."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta nazwa jest już zajęta."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outro participante já tem este nome."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Outro participante já tem este nome."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un alt membru are deja acest nume."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Участник с таким именем уже существует."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Iný účastník už má toto meno."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En annan deltagare har redan detta namn."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Başka bir katılımcı zaten bu ada sahip."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Інший учасник уже має це ім'я"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Một người tham gia khác đã có tên này."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此名字已被另一位群组成员占用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此名稱已被使用"
           }
         }
       }
     },
     "Enter an exchange rate.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Увядзіце курс абмену."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skrivit un eskemm moneiz."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introdueix un tipus de canvi."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadejte směnný kurz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gib einen Wechselkurs ein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εισαγάγετε μια ισοτιμία."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce un tipo de cambio."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sisesta vahetuskurss."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Idatzi truke-tasa bat."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Anna valuuttakurssi."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez un taux de change."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce un tipo de cambio."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Adj meg egy árfolyamot."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Masukkan kurs."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inserisci un tasso di cambio."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "為替レートを入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "환율을 입력하세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Įveskite valiutos kursą."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ഒരു വിനിമയ നിരക്ക് നൽകുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "विनिमय दर हाल्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Voer een wisselkoers in."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picatz un cors de cambi."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Wpisz kurs wymiany."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Digite uma cotação."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduz uma cotação."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introdu un curs valutar."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Введите курс обмена."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadajte výmenný kurz."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ange en växelkurs."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bir döviz kuru girin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Введіть курс обміну."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hãy nhập tỷ giá."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "请输入汇率。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "請輸入匯率。"
           }
         }
       }
     },
     "Enter at least one character.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Увядзіце прынамсі адзін сімвал."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skrivit un arouez da nebeutañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introdueix com a mínim un caràcter."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadejte alespoň jeden znak."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib mindestens ein Zeichen ein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εισαγάγετε τουλάχιστον έναν χαρακτήρα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduzca al menos un carácter."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisesta vähemalt üks tähemärk."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sartu gutxienez karaktere bat."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötä vähintään yksi merkki."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez au moins un caractère."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce polo menos un carácter."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adj meg legalább egy karaktert."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan setidaknya satu karakter."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci almeno un carattere."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少なくとも1文字入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최소 한 글자 이상 입력해 주세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Įveskite bent vieną simbolį."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "കുറഞ്ഞത് ഒരു അക്ഷരം നൽകുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कम्तीमा एउटा अक्षर लेख्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul ten minste één karakter in."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picatz almens un caractèr."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wprowadź co najmniej jeden znak."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite pelo menos um caractere."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite pelo menos um caractere."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți cel puțin un caracter."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите как минимум один символ."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadajte aspoň jeden znak."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ange minst ett tecken."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En az bir karakter girin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть принаймні один символ"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nhập ít nhất một ký tự."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入至少1个字符。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入至少 1 個字。"
           }
         }
       }
     },
     "Enter at least two characters.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Увядзіце прынамсі два сімвалы."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skrivit daou arouez da nebeutañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introdueix com a mínim dos caràcters."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadejte alespoň dva znaky."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib mindestens zwei Zeichen ein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εισαγάγετε τουλάχιστον δύο χαρακτήρες."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduzca al menos dos carácter."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisesta vähemalt kaks tähemärki."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sartu gutxienez bi karaktere."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötä vähintään kaksi merkkiä."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez au moins deux caractères."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce polo menos dous caracteres."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adj meg legalább két karaktert."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan setidaknya dua karakter."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci almeno due caratteri."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "少なくとも2文字入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최소 두 글자 이상 입력해 주세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Įveskite bent du simbolius."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "കുറഞ്ഞത് രണ്ട് അക്ഷരങ്ങൾ നൽകുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "कम्तीमा दुईवटा अक्षर लेख्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul ten minste twee karakters in."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picatz almens dos caractèrs."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wprowadź co najmniej dwa znaki."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite pelo menos dois caracteres."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite pelo menos dois caracteres."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți cel puțin două caractere."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите как минимум два символа."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadajte aspoň dva znaky."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ange minst två tecken."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En az iki karakter girin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть принаймні два символи"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nhập ít nhất hai ký tự."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入至少2个字符。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入至少 2 個字。"
           }
         }
       }
     },
     "Enter at most 50 characters.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Увядзіце не больш за 50 сімвалаў."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skrivit 50 arouez d’ar muiañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introdueix com a màxim cinquanta caràcters."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadejte nejvýše 50 znaků."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib maximal 50 Zeichen ein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εισαγάγετε το πολύ 50 χαρακτήρες."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduzca al menos treinta carácter."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisesta kõige rohkem 50 tähemärki."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sartu gutxienez 50 karaktere."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötä enintään 50 merkkiä."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez au plus 50 caractères."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce como máximo 50 caracteres."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maximum 50 karaktert adhatsz meg."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan maksimal 50 karakter."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci al massimo cinquanta caratteri."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大50文字まで入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최대 50자까지 입력하세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Įveskite ne daugiau kaip 50 simbolių."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "പരമാവധി 50 അക്ഷരങ്ങൾ നൽകുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बढीमा ५० अक्षर लेख्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul maximaal 50 karakters in."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picatz al mai 50 caractèrs."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wprowadź maksymalnie 50 znaków."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite no máximo 50 caracteres."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite no máximo 50 caracteres."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți cel mult 50 de caractere."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите максимум 50 символов."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadajte najviac 50 znakov."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ange högst 50 tecken."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En fazla 50 karakter girin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть не більше 50 символів"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nhập tối đa 50 ký tự."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入至少50个字符。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入至少 50 個字。"
           }
         }
       }
     },
     "Enter at most five characters.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Увядзіце не больш за пяць сімвалаў."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skrivit pemp arouez d’ar muiañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introdueix com a màxim cinc caràcters."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zadejte nejvýše pět znaků."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gib maximal fünf Zeichen ein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εισαγάγετε το πολύ πέντε χαρακτήρες."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduzca al menos cinco carácter."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sisesta kõige rohkem viis tähemärki."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sartu gutxienez bost karaktere."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Syötä enintään viisi merkkiä."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez au plus cinq caractères."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce como máximo cinco caracteres."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maxiumum öt karaktert adhatsz meg."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masukkan maksimal lima karakter."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inserisci al massimo cinque caratteri."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最大5文字まで入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최대 5자까지 입력하세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Įveskite ne daugiau kaip penkis simbolius."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "പരമാവധി അഞ്ച് അക്ഷരങ്ങൾ നൽകുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "बढीमा पाँच अक्षर लेख्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul maximaal vijf karakters in."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picatz al mai cinc caractèrs."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wprowadź maksymalnie pięć znaków."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite no máximo cinco caracteres."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Digite no máximo cinco caracteres."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Introduceți cel mult cinci caractere."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введите максимум 5 символов."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadajte najviac päť znakov."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ange högst fem tecken."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En fazla beş karakter girin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Введіть не більше п'яти символів"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nhập tối đa năm ký tự."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入至少5个字符。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請輸入至少 5 個字。"
           }
         }
       }
     },
     "Enter what was actually paid.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Увядзіце, колькі было заплачана на самай справе."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Skrivit ar pezh a zo bet paeet da wir."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introdueix el que es va pagar de debò."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadejte, kolik se skutečně zaplatilo."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gib ein, was tatsächlich bezahlt wurde."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εισαγάγετε το ποσό που πληρώθηκε πραγματικά."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce lo que se pagó realmente."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sisesta, kui palju tegelikult maksti."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Idatzi benetan zenbat ordaindu zen."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Anna, mitä oikeasti maksettiin."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Saisissez le montant réellement payé."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduce o que se pagou de verdade."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Add meg, mennyit fizettek valójában."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Masukkan jumlah yang sebenarnya dibayar."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Inserisci quanto è stato effettivamente pagato."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "実際に支払った金額を入力してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "실제로 결제한 금액을 입력하세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Įveskite, kiek iš tikrųjų buvo sumokėta."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "യഥാർത്ഥത്തിൽ അടച്ചത് നൽകുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "वास्तवमा तिरिएको रकम हाल्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Voer in wat er echt is betaald."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Picatz çò qu’es estat realament pagat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Wpisz kwotę, która faktycznie została zapłacona."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Digite o que foi realmente pago."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introduz o que foi realmente pago."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Introdu ce s-a plătit de fapt."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Введите, сколько было заплачено на самом деле."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zadajte, koľko sa skutočne zaplatilo."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ange vad som faktiskt betalades."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gerçekte ödenen tutarı girin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Введіть, скільки було фактично сплачено."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hãy nhập số tiền thực sự đã trả."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "请输入实际支付的金额。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "請輸入實際支付的金額。"
           }
         }
       }
     },
     "Invalid number.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Няправільны лік."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Niver direizh."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El número no és vàlid."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neplatné číslo."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ungültige Zahl."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Μη έγκυρος αριθμός."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Número inválido."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vigane number."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zenbaki baliogabea."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Epäkelpo numero."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Nombre invalide."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Número non válido."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Érvénytelen szám."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nomor tidak valid."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Numero invalido."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無効な数字です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "잘못된 숫자입니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neteisingas skaičius."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "അസാധുവായ സംഖ്യ."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "अमान्य सङ्ख्या।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ongeldig getal."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nombre invalid."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niewłaściwa liczba."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Número inválido."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Número inválido."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Număr invalid."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Неверное число."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Neplatné číslo."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Felaktigt nummer."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geçersiz numara."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Невірний номер"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Số không hợp lệ."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无效数值。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "數值無效。"
           }
         }
       }
     },
     "Sum of amounts must equal the expense amount.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сума ўсіх сум павінна роўнівацца суме расходу."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ar sammad eus ar sammoù a rank bezañ par da sammad an dispign."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La suma dels imports ha de ser igual a l’import de la despesa."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Součet částek se musí rovnat částce výdaje."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Die Summe der Beträge muss dem Betrag der Ausgabe entsprechen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Το άθροισμα των ποσών πρέπει να είναι ίσο με το ποσό του εξόδου."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La suma de los importes debe ser igual al importe del gasto."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Summade summa peab võrduma kulu summaga."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zenbatekoen batura gastuaren zenbatekoaren berdina izan behar da."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Summien summan on vastattava kulun summaa."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "La somme des montants doit être égale au montant de la dépense."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A suma dos importes debe ser igual ao importe do gasto."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Az összegek összegének meg kell egyeznie a kiadás összegével."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Jumlah dari semua nominal harus sama dengan jumlah pengeluaran."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La somma degli importi deve essere uguale all’importo della spesa."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "金額の合計は支出の金額と一致する必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "금액의 합계가 지출 금액과 같아야 합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Sumų suma turi būti lygi išlaidų sumai."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "തുകകളുടെ ആകെത്തുക ചെലവിന്റെ തുകയ്ക്ക് തുല്യമായിരിക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रकमहरूको जोड खर्चको रकमसँग बराबर हुनुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "De som van de bedragen moet gelijk zijn aan het bedrag van de uitgave."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La soma dels montants deu èsser egala al montant de la despensa."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suma kwot musi być równa kwocie wydatku."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A soma dos valores deve ser igual ao valor da despesa."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A soma dos valores deve ser igual ao valor da despesa."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suma sumelor trebuie să fie egală cu suma cheltuielii."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сумма всех сумм должна равняться сумме расхода."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Súčet súm sa musí rovnať sume výdavku."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Summan av beloppen måste vara lika med utgiftens belopp."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tutarların toplamı masraf tutarına eşit olmalıdır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сума всіх сум має дорівнювати сумі витрати."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tổng các số tiền phải bằng số tiền của khoản chi."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "各项金额之和必须等于消费金额。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "各項金額加總必須等於消費金額。"
           }
         }
       }
     },
     "Sum of percentages must equal 100.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сума працэнтаў павінна роўнівацца 100."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ar sammad eus ar c’hantadoù a rank bezañ 100."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La suma dels percentatges ha de ser 100."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Součet procent musí být 100."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Die Summe der Prozentwerte muss 100 ergeben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Το άθροισμα των ποσοστών πρέπει να είναι 100."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La suma de los porcentajes debe ser 100."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Protsentide summa peab olema 100."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ehunekoen batura 100 izan behar da."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Prosenttien summan on oltava 100."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "La somme des pourcentages doit être égale à 100."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A suma das porcentaxes debe ser 100."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A százalékok összegének 100-nak kell lennie."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Jumlah persentase harus 100."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La somma delle percentuali deve essere 100."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "パーセントの合計は100になる必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "퍼센트의 합계가 100이어야 합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Procentų suma turi būti 100."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ശതമാനങ്ങളുടെ ആകെത്തുക 100 ആയിരിക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "प्रतिशतको जोड १०० हुनुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "De som van de percentages moet 100 zijn."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La soma dels percentatges deu far 100."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suma procentów musi wynosić 100."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A soma das porcentagens deve ser 100."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A soma das porcentagens deve ser 100."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suma procentelor trebuie să fie 100."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сумма процентов должна равняться 100."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Súčet percent musí byť 100."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Summan av procentsatserna måste vara 100."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Yüzdelerin toplamı 100 olmalıdır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сума відсотків має дорівнювати 100."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tổng các phần trăm phải bằng 100."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "各项百分比之和必须等于 100。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "各項百分比加總必須等於 100。"
           }
         }
       }
     },
     "The amount must be lower than 10,000,000.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сума павінна быць меншай за 10 000 000."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ar sammad a rank bezañ nebeutoc’h eget 10 000 000."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'import ha de ser inferior a 10.000.000."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Částka musí být nižší než 10 000 000."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Betrag muss kleiner als 10.000.000 sein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Το ποσό πρέπει να είναι μικρότερο από 10.000.000."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El importe debe ser inferior a 10.000.000."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summa peab olema väiksem kui 10 000 000."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zenbatekoa 10.000.000 baino txikiagoa izan behar du."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summan pitää olla pienempi kuin 10 000 000."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Le montant doit être inférieur à 10 000 000."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O importe debe ser inferior a 10.000.000."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az összegnek kisebbnek kell lennie, mint 10,000,000."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlahnya harus kurang dari 10.000.000."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'importo deve essere inferiore a 10.000.000."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金額は10,000,000未満である必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "금액은 10,000,000보다 작아야 해요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma negali viršyti 10 000 000."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "തുക 1,00,00,000 ൽ കുറവായിരിക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रकम १,००,००,००० भन्दा कम हुनुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het bedrag mag niet hoger zijn dan 10,000,000."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo montant deu èsser inferior a 10 000 000."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kwota musi być niższa niż 10 000 000."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor deve ser inferior a 10.000.000."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor deve ser inferior a 10.000.000."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma trebuie să fie mai mică de 10,000,000."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сумма должна быть меньше 10 000 000."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suma musí byť menšia ako 10 000 000."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beloppet måste vara lägre än 10 000 000."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutar 10.000.000'dan düşük olmalı."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сума повинна бути меншою за 10,000,000"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Số tiền phải nhỏ hơn 10.000.000."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金额必须小于10,000,000。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金額需小於 10,000,000。"
           }
         }
       }
     },
     "The amount must not be zero.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Сума не павінна быць нулём."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ar sammad ne rank ket bezañ mann."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'import no por ser zero."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Částka nesmí být nula."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Betrag darf nicht 0 sein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Το ποσό δεν πρέπει να είναι μηδέν."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El importe no debe ser cero."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summa ei tohi olla null."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zenbatekoa ezin da zero izan."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summa ei voi olla nolla."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Le montant ne doit pas être nul."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O importe non pode ser cero."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az összeg nem lehet nulla."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jumlahnya tidak boleh nol."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'importo non deve essere zero."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金額はゼロであってはなりません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "금액은 0이 될 수 없어요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma negali būti lygi nuliui."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "തുക പൂജ്യമാകരുത്."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "रकम शून्य हुनुहुँदैन।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Het bedrag moet hoger zijn dan 0."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo montant deu pas èsser nul."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kwota nie może być zerem."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor não deve ser zero."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O valor não deve ser zero."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suma nu trebuie să fie zero."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сумма не может быть нулевой."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Suma nesmie byť nula."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summan kan inte vara noll."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tutar sıfır olamaz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Сума не повинна дорівнювати нулю"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Số tiền không được bằng không."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金额不可以为0。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金額不可為 0。"
           }
         }
       }
     },
     "The expense must be paid for at least one participant.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Расход павінен быць аплачаны прынамсі за аднаго ўдзельніка."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "An dispign a rank bezañ paeet evit ur perzhiad da nebeutañ."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La despesa ha de ser pagada per, com a mínim, un participant."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Výdaj musí být zaplacen alespoň za jednoho účastníka."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Ausgabe muss für mindestens einen Teilnehmer bezahlt werden."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Το έξοδο πρέπει να πληρώνεται για τουλάχιστον έναν συμμετέχοντα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El gasto debe ser pagado por al menos un participante."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kulu peab olema makstud vähemalt ühe osaleja eest."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gastua gutxienez kide batek ordaindu behar du."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valitse vähintään yksi osallistuja."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "La dépense doit être payée pour au moins un participant."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O gasto debe pagarse para polo menos un participante."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A kiadáshoz legalább egy résztvevőt ki kell jelölj."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pengeluaran harus dibayarkan untuk setidaknya satu peserta."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La spesa deve essere pagata per almeno un partecipante."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支出は少なくとも1人の参加者のために支払われている必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "지출에는 최소 한 명의 참여자가 포함되어야 합니다."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turite pasirinkti bent vieną dalyvį, kuriam priskiriamos išlaidos."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ചെലവ് കുറഞ്ഞത് ഒരു പങ്കാളിക്ക് വേണ്ടിയെങ്കിലും അടച്ചതായിരിക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "खर्च कम्तीमा एक सहभागीका लागि तिरिएको हुनुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De uitgave moet voor ten minste één deelnemer zijn gedaan."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "La despensa deu èsser pagada per almens un participant."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wydatek musi zostać opłacony za co najmniej jednego uczestnika."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A despesa deve ser paga para pelo menos um participante."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A despesa deve ser paga para pelo menos um participante."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cheltuiala trebuie plătită pentru cel puțin un membru."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "За этот расход должен заплатить как минимум один участник."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Výdavok musí byť zaplatený aspoň za jedného účastníka."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kostnaden måste betalas för minst en deltagare."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masraf en az bir katılımcı için ödenmiş olmalıdır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Витрата повинна бути сплачена принаймні для одного учасника"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Khoản chi phải được trả cho ít nhất một người tham gia."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这项消费必须支付给至少1名群组成员。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這筆消費必須包含至少一個成員。"
           }
         }
       }
     },
     "The rate must be strictly greater than zero.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Курс павінен быць строга большым за нуль."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "An eskemm a rank bezañ strizh brasoc’h eget mann."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La taxa ha de ser estrictament major que zero."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tato hodnota musí být jednoznačně větší než nula."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Wechselkurs muss unbedingt größer als Null sein."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Η ισοτιμία πρέπει να είναι αυστηρά μεγαλύτερη από το μηδέν."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La tasa debe ser mayor a cero."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kurss peab olema rangelt suurem kui null."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tasa zero baino handiagoa izan behar du."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kurssin on oltava nollaa suurempi."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Le taux de change doit être strictement supérieur à zéro."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O tipo debe ser estritamente maior que cero."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az árfolyamnak nagyobbnak kell lennie, mint nulla."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Angkanya harus lebih besar dari nol."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il tasso deve essere strettamente maggiore di zero."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "レートは必ずゼロより大きくなければなりません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "환율은 0보다 커야 해요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kursas turi būti didesnis už nulį."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "നിരക്ക് പൂജ്യത്തേക്കാൾ കർശനമായി വലുതായിരിക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "दर शून्यभन्दा कडाइका साथ ठुलो हुनुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "De koers moet groter dan nul zijn."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo cors deu èsser estrictament superior a zèro."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kurs musi być większy od zera."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A taxa deve ser maior que zero."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A taxa deve ser maior que zero."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cursul trebuie să fie strict mai mare decât zero."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Курс должен быть строго больше нуля."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kurz musí byť prísne väčší ako nula."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kursen måste vara strikt större än noll."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kur sıfırdan büyük olmalı."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Курс має бути більшим за нуль."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tỷ giá phải lớn hơn không."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "汇率必须为正数（大于0）。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "匯率必須嚴格大於零。"
           }
         }
       }
     },
     "This group’s currency code isn’t valid. Pick a currency, or choose a custom symbol.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Код валюты гэтай групы несапраўдны. Выберыце валюту або ўласны сімвал."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ar c’hod moneiz eus ar strollad-mañ n’eo ket mat. Dibabit ur moneiz pe un arouez personelaet."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El codi de moneda d’aquest grup no és vàlid. Tria una moneda o un símbol personalitzat."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kód měny této skupiny není platný. Vyberte měnu nebo vlastní symbol."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Der Währungscode dieser Gruppe ist ungültig. Wähle eine Währung oder ein eigenes Symbol."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ο κωδικός νομίσματος αυτής της ομάδας δεν είναι έγκυρος. Επιλέξτε ένα νόμισμα ή ένα προσαρμοσμένο σύμβολο."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "El código de moneda de este grupo no es válido. Elige una moneda o un símbolo personalizado."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Selle grupi valuutakood ei kehti. Vali valuuta või kohandatud sümbol."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Talde honen moneta-kodea ez da baliozkoa. Aukeratu moneta bat edo ikur pertsonalizatu bat."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tämän ryhmän valuuttakoodi ei kelpaa. Valitse valuutta tai oma symboli."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Le code de devise de ce groupe n’est pas valide. Choisissez une devise, ou optez pour un symbole personnalisé."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O código de moeda deste grupo non é válido. Escolle unha moeda ou un símbolo personalizado."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "A csoport pénznemkódja érvénytelen. Válassz pénznemet vagy egyéni szimbólumot."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kode mata uang grup ini tidak valid. Pilih mata uang atau simbol kustom."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Il codice valuta di questo gruppo non è valido. Scegli una valuta oppure un simbolo personalizzato."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "このグループの通貨コードが無効です。通貨を選ぶか、カスタム記号を使ってください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "이 그룹의 통화 코드가 올바르지 않습니다. 통화를 선택하거나 사용자 지정 기호를 사용하세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Šios grupės valiutos kodas neteisingas. Pasirinkite valiutą arba pasirinktinį simbolį."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "ഈ ഗ്രൂപ്പിന്റെ കറൻസി കോഡ് സാധുവല്ല. ഒരു കറൻസി അല്ലെങ്കിൽ ഇഷ്ടാനുസൃത ചിഹ്നം തിരഞ്ഞെടുക്കുക."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "यो समूहको मुद्रा कोड मान्य छैन। मुद्रा वा अनुकूल चिन्ह छान्नुहोस्।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "De valutacode van deze groep is ongeldig. Kies een valuta of een eigen symbool."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lo còde de moneda d’aqueste grop es pas valid. Causissètz una moneda o un simbòl personalizat."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kod waluty tej grupy jest nieprawidłowy. Wybierz walutę lub własny symbol."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O código de moeda deste grupo não é válido. Escolha uma moeda ou um símbolo personalizado."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "O código de moeda deste grupo não é válido. Escolhe uma moeda ou um símbolo personalizado."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Codul monedei acestui grup nu este valid. Alege o monedă sau un simbol personalizat."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Код валюты этой группы недействителен. Выберите валюту или свой символ."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kód meny tejto skupiny nie je platný. Vyberte menu alebo vlastný symbol."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gruppens valutakod är ogiltig. Välj en valuta eller en egen symbol."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bu grubun para birimi kodu geçerli değil. Bir para birimi seçin ya da özel bir simge kullanın."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Код валюти цієї групи недійсний. Виберіть валюту або власний символ."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mã tiền tệ của nhóm này không hợp lệ. Hãy chọn một loại tiền hoặc ký hiệu tùy chỉnh."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此群组的货币代码无效。请选择一种货币，或改用自定义符号。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "此群組的貨幣代碼無效。請選擇一種貨幣，或改用自訂符號。"
           }
         }
       }
     },
     "You must enter an amount.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Вы павінны ўвесці суму."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Rankout a rit skrivañ ur sammad."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cal introduïr un import."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musíte zadat částku."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du musst einen Betrag angeben."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Πρέπει να εισαγάγετε ένα ποσό."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debe introducir un importe."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pead sisestama summa."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zenbateko bat sartu behar duzu."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Summa puuttuu."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Vous devez saisir un montant."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Debes introducir un importe."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meg kell adj egy összeget."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda harus memasukkan jumlah."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Devi inserire un importo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "金額を入力する必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "금액을 입력해 주세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Būtina įvesti sumą."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "നിങ്ങൾ ഒരു തുക നൽകണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "तपाईंले रकम हाल्नुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vul een bedrag in."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Devètz picar un montant."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Należy wprowadzić kwotę."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você deve inserir um valor."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deve inserir um valor."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trebuie să introduceți o sumă."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пожалуйста, введите сумму."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Musíte zadať sumu."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du måste ange en summa."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir tutar girmelisiniz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Необхідно ввести суму"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bạn phải nhập số tiền."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你必须输入一个金额。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "必須輸入一個金額。"
           }
         }
       }
     },
     "You must select a participant.": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вы павінны выбраць ўдзельніка."
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Rankout a rit dibab ur perzhiad."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Has de triar un participant."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musíte vybrat účastníka."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du musst einen Teilnehmer auswählen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Πρέπει να επιλέξετε έναν συμμετέχοντα."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Debe seleccionar un participante."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pead valima osaleja."
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kide bat hautatu behar duzu."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Osallistuja puuttuu."
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Vous devez sélectionner un participant."
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Debes seleccionar un participante."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ki kell válassz egy résztvevőt."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anda harus memilih peserta."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "È necessario selezionare un partecipante."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "参加者を選択する必要があります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "참가자를 선택해 주세요."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Būtina pasirinkti dalyvį."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "നിങ്ങൾ ഒരു പങ്കാളിയെ തിരഞ്ഞെടുക്കണം."
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "तपाईंले सहभागी छान्नुपर्छ।"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecteer een deelnemer die de uitgave heeft gedaan."
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Devètz seleccionar un participant."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musisz wybrać członka."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você deve selecionar um participante."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deve selecionar um participante."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trebuie să selectați un membru."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Пожалуйста, выберите участника."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Musíte vybrať účastníka."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du måste välja en deltagare."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bir katılımcı seçmelisiniz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ви повинні обрати учасника"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Bạn phải chọn một người tham gia."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你必须选择一个群组成员。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "必須選擇一個成員。"
           }
         }
       }

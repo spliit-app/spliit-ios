@@ -189,6 +189,69 @@ struct LiveServerTests {
         #expect(cleared.originalCurrency == nil)
     }
 
+    @Test("The CSV export is the web app's file: BOM, columns, shares, escaping")
+    func exportsExpensesAsCSV() async throws {
+        let client = try client
+        let created = try await client.call(
+            Spliit.createGroup(
+                GroupFormValues(
+                    name: "Export round trip",
+                    currency: "€",
+                    currencyCode: "EUR",
+                    participants: [.init(name: "Dana"), .init(name: "=Eli")]
+                )
+            )
+        )
+        let group = try #require(try await client.call(Spliit.group(id: created.groupId)).group)
+        let dana = try #require(group.participants.first { $0.name == "Dana" })
+        let eli = try #require(group.participants.first { $0.name == "=Eli" })
+        let paidFor: [ExpenseFormValues.PaidFor] = [
+            .init(participant: dana.id, shares: 100),
+            .init(participant: eli.id, shares: 100),
+        ]
+        // Midday UTC, so the stored day is the 14th wherever the test runs.
+        let day = Date(timeIntervalSince1970: 1_773_489_600)
+
+        _ = try await client.call(
+            Spliit.createExpense(
+                groupId: group.id,
+                ExpenseFormValues(
+                    title: "Dinner", expenseDate: day, amount: 4250,
+                    paidBy: dana.id, paidFor: paidFor
+                )
+            )
+        )
+        _ = try await client.call(
+            Spliit.createExpense(
+                groupId: group.id,
+                ExpenseFormValues(
+                    title: "=SUM(A1)", expenseDate: day, amount: 3696,
+                    paidBy: eli.id, paidFor: paidFor,
+                    originalAmount: 4000, originalCurrency: "USD",
+                    conversionRate: Decimal(string: "0.9241")
+                )
+            )
+        )
+
+        let file = try await ExpenseExporter(baseURL: try #require(LiveServer.baseURL))
+            .export(.csv, groupID: group.id, groupName: group.name)
+
+        #expect(file.data.prefix(3) == Data([0xEF, 0xBB, 0xBF]))
+        let text = String(decoding: file.data.dropFirst(3), as: UTF8.self)
+        let lines = text.split(whereSeparator: \.isNewline).map(String.init)
+        #expect(lines.count == 3)
+        #expect(lines[0] == "\"Date\",\"Description\",\"Category\",\"Currency\",\"Cost\",\"Original cost\",\"Original currency\",\"Conversion rate\",\"Is Reimbursement\",\"Split mode\",\"Dana\",\"'=Eli\"")
+        let rows = Set(lines.dropFirst())
+        #expect(rows.contains("\"2026-03-14\",\"Dinner\",\"General\",\"EUR\",\"42.50\",,,,\"No\",\"Evenly\",21.25,-21.25"))
+        let jsonFile = try await ExpenseExporter(baseURL: try #require(LiveServer.baseURL))
+            .export(.json, groupID: group.id, groupName: group.name)
+        let object = try #require(try JSONSerialization.jsonObject(with: jsonFile.data) as? [String: Any])
+        #expect(object["name"] as? String == "Export round trip")
+        #expect((object["expenses"] as? [[String: Any]])?.count == 2)
+        #expect((object["participants"] as? [[String: Any]])?.count == 2)
+        #expect(rows.contains("\"2026-03-14\",\"'=SUM(A1)\",\"General\",\"EUR\",\"36.96\",\"40.00\",\"USD\",\"0.9241\",\"No\",\"Evenly\",-18.48,18.48"))
+    }
+
     @Test("Balances come back consistent after an expense is added")
     func readsBalances() async throws {
         let client = try client

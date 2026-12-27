@@ -55,6 +55,7 @@ struct ExpenseListView: View {
                     .buttonStyle(.borderedProminent)
                     .accessibilityIdentifier(AccessibilityID.ExpenseList.emptyAddButton)
             }
+            .refreshable { await model.reloadAfterExpenseChange(using: client) }
         } else {
             list
         }

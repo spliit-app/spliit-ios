@@ -17,6 +17,8 @@ struct EmptyState<Actions: View>: View {
         case icon(String)
     }
 
+    @Environment(\.refresh) private var refresh
+
     let art: Art
     let title: Text
     var description: Text?
@@ -30,7 +32,7 @@ struct EmptyState<Actions: View>: View {
             ScrollView {
                 content.frame(maxWidth: .infinity, minHeight: proxy.size.height)
             }
-            .scrollBounceBehavior(.basedOnSize)
+            .scrollBounceBehavior(refresh == nil ? .basedOnSize : .always)
         }
     }
 

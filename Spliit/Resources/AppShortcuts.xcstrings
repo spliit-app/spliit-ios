@@ -3,40 +3,832 @@
   "strings": {
     "Add an expense to ${group} in ${applicationName}": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Дадаць расход у ${group} у ${applicationName}"
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ouzhpennañ un dispign da ${group} e ${applicationName}"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Afegeix una despesa a ${group} a ${applicationName}"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Přidat výdaj do skupiny ${group} v ${applicationName}"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Eine Ausgabe zu ${group} in ${applicationName} hinzufügen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Προσθήκη εξόδου στην ομάδα ${group} στο ${applicationName}"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Añadir un gasto a ${group} en ${applicationName}"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lisa kulu gruppi ${group} rakenduses ${applicationName}"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gehitu gastu bat ${group} taldeari ${applicationName} aplikazioan"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lisää kulu ryhmään ${group} sovelluksessa ${applicationName}"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Ajouter une dépense à ${group} dans ${applicationName}"
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Engadir un gasto a ${group} en ${applicationName}"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Kiadás hozzáadása a(z) ${group} csoporthoz a(z) ${applicationName} alkalmazásban"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tambahkan pengeluaran ke ${group} di ${applicationName}"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Aggiungi una spesa a ${group} in ${applicationName}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}で${group}に支出を追加"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}에서 ${group}에 지출 추가"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pridėti išlaidų į ${group} programoje ${applicationName}"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}-ൽ ${group}-ലേക്ക് ഒരു ചെലവ് ചേർക്കുക"
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} मा ${group} मा खर्च थप्नुहोस्"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Een uitgave toevoegen aan ${group} in ${applicationName}"
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Apondre una despensa a ${group} dins ${applicationName}"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dodaj wydatek do ${group} w ${applicationName}"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Adicionar uma despesa a ${group} no ${applicationName}"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Adicionar uma despesa a ${group} no ${applicationName}"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Adaugă o cheltuială în ${group} în ${applicationName}"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Добавить расход в ${group} в ${applicationName}"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pridať výdavok do skupiny ${group} v ${applicationName}"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Lägg till en utgift i ${group} i ${applicationName}"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} uygulamasında ${group} grubuna masraf ekle"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Додати витрату до ${group} у ${applicationName}"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Thêm khoản chi vào ${group} trong ${applicationName}"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 ${applicationName} 中为 ${group} 添加一笔消费"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 ${applicationName} 中為 ${group} 新增一筆消費"
           }
         }
       }
     },
     "New ${applicationName} expense in ${group}": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Новы расход ${applicationName} у ${group}"
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dispign ${applicationName} nevez e ${group}"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nova despesa de ${applicationName} a ${group}"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nový výdaj ${applicationName} ve skupině ${group}"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Neue ${applicationName}-Ausgabe in ${group}"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Νέο έξοδο ${applicationName} στην ομάδα ${group}"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nuevo gasto de ${applicationName} en ${group}"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Uus ${applicationName} kulu grupis ${group}"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} gastu berria ${group} taldean"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Uusi ${applicationName}-kulu ryhmään ${group}"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Nouvelle dépense ${applicationName} dans ${group}"
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Gasto novo de ${applicationName} en ${group}"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Új ${applicationName}-kiadás a(z) ${group} csoportban"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pengeluaran ${applicationName} baru di ${group}"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nuova spesa ${applicationName} in ${group}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}の${group}に新しい支出"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}의 ${group}에 새 지출"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Naujos ${applicationName} išlaidos grupėje ${group}"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}-ൽ ${group}-ൽ പുതിയ ചെലവ്"
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} मा ${group} मा नयाँ खर्च"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nieuwe ${applicationName}-uitgave in ${group}"
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Despensa ${applicationName} novèla dins ${group}"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nowy wydatek ${applicationName} w ${group}"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nova despesa do ${applicationName} em ${group}"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nova despesa do ${applicationName} em ${group}"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Cheltuială nouă ${applicationName} în ${group}"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Новый расход ${applicationName} в ${group}"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Nový výdavok ${applicationName} v skupine ${group}"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ny ${applicationName}-utgift i ${group}"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} uygulamasında ${group} grubunda yeni masraf"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Нова витрата ${applicationName} у ${group}"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Khoản chi ${applicationName} mới trong ${group}"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} 中 ${group} 的新消费"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} 中 ${group} 的新消費"
           }
         }
       }
     },
     "Open ${group} in ${applicationName}": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Адкрыць ${group} у ${applicationName}"
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Digeriñ ${group} e ${applicationName}"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Obre ${group} a ${applicationName}"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Otevřít ${group} v ${applicationName}"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${group} in ${applicationName} öffnen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Άνοιγμα της ομάδας ${group} στο ${applicationName}"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Abrir ${group} en ${applicationName}"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ava ${group} rakenduses ${applicationName}"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Ireki ${group} ${applicationName} aplikazioan"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Avaa ${group} sovelluksessa ${applicationName}"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Ouvrir ${group} dans ${applicationName}"
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Abrir ${group} en ${applicationName}"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${group} megnyitása a(z) ${applicationName} alkalmazásban"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Buka ${group} di ${applicationName}"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Apri ${group} in ${applicationName}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}で${group}を開く"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}에서 ${group} 열기"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Atidaryti ${group} programoje ${applicationName}"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}-ൽ ${group} തുറക്കുക"
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} मा ${group} खोल्नुहोस्"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Open ${group} in ${applicationName}"
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Dobrir ${group} dins ${applicationName}"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Otwórz ${group} w ${applicationName}"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Abrir ${group} no ${applicationName}"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Abrir ${group} no ${applicationName}"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Deschide ${group} în ${applicationName}"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Открыть ${group} в ${applicationName}"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Otvoriť ${group} v ${applicationName}"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Öppna ${group} i ${applicationName}"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} uygulamasında ${group} grubunu aç"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Відкрити ${group} у ${applicationName}"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mở ${group} trong ${applicationName}"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 ${applicationName} 中打开 ${group}"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 ${applicationName} 中開啟 ${group}"
           }
         }
       }
     },
     "Show ${group} in ${applicationName}": {
       "localizations": {
+        "be": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Паказаць ${group} у ${applicationName}"
+          }
+        },
+        "br": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Diskouez ${group} e ${applicationName}"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostra ${group} a ${applicationName}"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zobrazit ${group} v ${applicationName}"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${group} in ${applicationName} anzeigen"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Εμφάνιση της ομάδας ${group} στο ${applicationName}"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostrar ${group} en ${applicationName}"
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Näita ${group} rakenduses ${applicationName}"
+          }
+        },
+        "eu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Erakutsi ${group} ${applicationName} aplikazioan"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Näytä ${group} sovelluksessa ${applicationName}"
+          }
+        },
         "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Afficher ${group} dans ${applicationName}"
+          }
+        },
+        "gl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Amosar ${group} en ${applicationName}"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${group} megjelenítése a(z) ${applicationName} alkalmazásban"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Tampilkan ${group} di ${applicationName}"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostra ${group} in ${applicationName}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}で${group}を表示"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}에서 ${group} 표시"
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Rodyti ${group} programoje ${applicationName}"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName}-ൽ ${group} കാണിക്കുക"
+          }
+        },
+        "ne": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} मा ${group} देखाउनुहोस्"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Toon ${group} in ${applicationName}"
+          }
+        },
+        "oc": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostrar ${group} dins ${applicationName}"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Pokaż ${group} w ${applicationName}"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostrar ${group} no ${applicationName}"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Mostrar ${group} no ${applicationName}"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Afișează ${group} în ${applicationName}"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Показать ${group} в ${applicationName}"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Zobraziť ${group} v ${applicationName}"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Visa ${group} i ${applicationName}"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "${applicationName} uygulamasında ${group} grubunu göster"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Показати ${group} у ${applicationName}"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "Hiện ${group} trong ${applicationName}"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 ${applicationName} 中显示 ${group}"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "needs_review",
+            "value": "在 ${applicationName} 中顯示 ${group}"
           }
         }
       }

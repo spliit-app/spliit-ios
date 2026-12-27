@@ -1,0 +1,7 @@
+{
+  "app": {
+    "Add expense": "Expenses.create",
+    "Add Expense": "Expenses.create",
+    "Suggested payments": "Balances.Reimbursements.title"
+  }
+}

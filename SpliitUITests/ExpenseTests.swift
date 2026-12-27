@@ -40,6 +40,26 @@ final class ExpenseTests: SpliitUITestCase {
     }
 
     @MainActor
+    func testPullToRefreshShowsTheFirstExpenseAddedElsewhere() async throws {
+        let group = try await api.createGroup(name: "Refresh", participants: ["Ana", "Bruno"])
+        let app = launchApp(recentGroups: SpliitTestAPI.recentGroupsJSON([(group.id, "Refresh")]))
+
+        app.staticTexts[AccessibilityID.GroupsList.rowTitle(group.id)].tap()
+        let emptyAdd = app.buttons[AccessibilityID.ExpenseList.emptyAddButton]
+        assertExists(emptyAdd, "The group should open with no expenses.")
+
+        try await api.createExpense(in: group, title: "Coffee", amount: 500, paidBy: "Bruno")
+        XCTAssertTrue(emptyAdd.exists, "The list should still be empty before the pull.")
+
+        let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.3))
+        let end = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.8))
+        start.press(forDuration: 0.05, thenDragTo: end)
+
+        assertExists(app.staticTexts["Coffee"], "Pulling down should reveal the first expense.")
+        XCTAssertFalse(emptyAdd.exists)
+    }
+
+    @MainActor
     func testEditAnExpense() async throws {
         let group = try await api.createGroup(name: "Edits", participants: ["Ana", "Bruno"])
         try await api.createExpense(in: group, title: "Coffee", amount: 500, paidBy: "Ana")

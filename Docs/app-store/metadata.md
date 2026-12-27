@@ -1,4 +1,4 @@
-# App Store Connect — Spliit 2.7.0
+# App Store Connect — Spliit 2.7.1
 
 Everything the listing needs, in the two languages it is published in, plus the screenshots and
 the script that regenerates them.
@@ -9,26 +9,11 @@ the wrap in it. The counts beside each heading are the limits App Store Connect 
 they are checked, not estimated.
 
 - **App**: Spliit — `app.spliit.spliitmobile`
-- **Version**: 2.7.0, build 31, uploaded and attached to the 2.7.0 record. 2.6.1 is
-  `READY_FOR_SALE`, which *closes* that train — a further build for it is refused with 90186, and
-  90062 beside it asking for a higher marketing version. So the first upload after a release moves
-  both numbers, not just the build
-- **What shipped before**: 2.6.1 went out as build 30 — expense dates on the right day west of
-  UTC — 2.6.0 as build 29 — calculations in the amount and share fields — 2.5.0 as build 28 —
-  the category suggested from the title and the odd cent kept put — 2.4.0 as build 27 — each share's amount and the fuller
-  Shortcuts action — 2.3.0 as build 26 — the default split — and 2.2.0 as build
-  **25**, not the 24 this file once said: the totals fix (#47) went up while its own pull request
-  was still open, replaced 24 on the 2.2 record before review, and was approved there. The build
-  attached to a version record is the one that shipped it; the upload dates in App Store Connect
-  are what settle a question like this, not this file. The release notes below are what landed
-  since 2.6.1 and nothing older: what each expense does to your balance (#74), and a search
-  result that says it matched through its notes (#75). The notes say "a server recent enough"
-  rather than naming spliit.app, because searching notes is spliit#660's and nothing in the
-  response says which kind of instance answered. The description's search line drops "by
-  title" for the same reason
-- **Filed already**: everything in §2 and §3 is in App Store Connect on the 2.7.0 record, and the
-  screenshots carried forward from 2.6.1 unchanged — the release adds no screen worth reshooting.
-  What is left before submitting is §8
+- **Version**: 2.7.1, build 32, submitted for review with automatic release after approval.
+- **Changes since 2.7.0 (31)**: pull to refresh an empty expense list (#85).
+- **Listing**: English and French release notes are in §2 and §3. App Store Connect carried
+  forward the descriptions, keywords and screenshots from 2.7.0. The promotional text was
+  copied from 2.7.0 in both languages.
 - **Replaces**: the Expo / React Native app, in place, on the same listing
 - **Localizations**: English (U.S.) — primary, French (France)
 - **Minimum iOS**: 26.0. Everyone below it keeps 1.2.0 through the App Store's
@@ -138,12 +123,7 @@ Free and open source: github.com/spliit-app
 ### What's New in This Version
 
 ```
-See what each expense means for you.
-
-• Once you've said who you are in a group, every expense says what it does to your balance: "You lent €95.10" in green, "You borrowed €6.00" in red, or "Not involved" when it left you out. The amounts match the Balances tab to the cent
-• Search finds expenses by their notes as well as their titles, on a Spliit server recent enough to do it, and a result found through its notes says so
-
-Still no account, and still nothing to sign in to.
+You can now pull down to refresh an empty expense list. If someone adds the first expense from another device, you can see it without leaving the group.
 ```
 
 ---
@@ -210,12 +190,7 @@ Libre et open source : github.com/spliit-app
 ### Nouveautés de cette version
 
 ```
-Voyez ce que chaque dépense change pour vous.
-
-• Une fois que vous avez indiqué qui vous êtes dans un groupe, chaque dépense dit ce qu'elle change à votre solde : « Vous avez prêté 95,10 € » en vert, « Vous avez emprunté 6,00 € » en rouge, ou « Non concerné » quand elle ne vous implique pas. Les montants correspondent au centime près à l'onglet Soldes
-• La recherche trouve les dépenses par leurs notes autant que par leur titre, sur un serveur Spliit assez récent pour le faire, et un résultat trouvé dans ses notes le signale
-
-Toujours pas de compte, et toujours rien à quoi se connecter.
+Vous pouvez désormais tirer la liste des dépenses vers le bas pour l’actualiser, même si elle est vide. Si quelqu’un ajoute la première dépense depuis un autre appareil, vous pouvez la voir sans quitter le groupe.
 ```
 
 ---
@@ -507,16 +482,13 @@ follows the decision about where the page lives, so it is not drafted here.
       Whether it is the first impression the listing wants is a judgement call, and the
       alternative — dropping `TARGETED_DEVICE_FAMILY` to iPhone only — is a product decision
       with a cost of its own
-- [x] ~~Upload a build.~~ **2.7.0 (31) is uploaded, processed and attached to the 2.7.0 record** —
-      what each expense does to your balance, and search results found through their notes. Both
-      numbers moved together, 2.6.1 being approved having closed that train. Apple mails you if processing fails after an upload that reported success
-- [x] ~~Fill in the listing.~~ Release notes, promotional text and the description's search line
-      are on the 2.7.0 record in both languages; the keywords and the five framed screenshots
-      carried forward from 2.6.1 untouched
+- [x] Attach build 32 to 2.7.1 and verify the English and French release notes.
+- [x] Verify the five iPhone and five iPad screenshots in each language.
+- [x] Submit 2.7.1 for review with automatic release after approval.
 - [ ] The keywords live on App Store Connect are not the ones in §2 and §3: both languages still
       end on the older set (`…ledger,tab,iou` and `…ami,note,compte`), without "receipt" and
-      "scan". 2.7.0 carried them forward as they were; filing the ones here is one edit per
-      language on the 2.7.0 record, if they are still the ones wanted
+      "scan". 2.7.1 carried them forward as they were; filing the ones here is one edit per
+      language on the 2.7.1 record, if they are still the ones wanted
 - [ ] The privacy policy at spliit.app names Plausible; it should name Umami too, now that the
       app reports to both (§7's draft does)
 - [ ] Check what share of the installed base is below iOS 26; they stay on 1.2.0
